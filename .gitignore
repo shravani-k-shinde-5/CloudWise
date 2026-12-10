@@ -1,0 +1,38 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Raw and processed datasets
+backend/data/raw/
+backend/data/processed/
+
+# Generated ML models
+backend/models/*.pkl
+backend/models/*.joblib
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Frontend dependencies and build files
+node_modules/
+dist/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+

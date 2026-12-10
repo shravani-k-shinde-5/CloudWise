@@ -1,0 +1,54 @@
+{
+    "model_name": "Temporal Isolation Forest",
+    "learning_type": "unsupervised",
+    "feature_columns": [
+        "cpu_change",
+        "memory_change",
+        "cpu_absolute_change",
+        "memory_absolute_change"
+    ],
+    "contamination": 0.03,
+    "anomaly_threshold": 0.6271056678714929,
+    "training_records": 12436,
+    "validation_records": 3456,
+    "testing_records": 3522,
+    "final_training_records": 15892,
+    "validation_metrics": {
+        "records": 3456,
+        "anomaly_count": 82,
+        "normal_count": 3374,
+        "anomaly_percentage": 2.372685185185185,
+        "mean_anomaly_score": 0.4550150704716301,
+        "maximum_anomaly_score": 0.7309525241829006
+    },
+    "test_metrics": {
+        "records": 3522,
+        "anomaly_count": 86,
+        "normal_count": 3436,
+        "anomaly_percentage": 2.441794434980125,
+        "mean_anomaly_score": 0.4513891232532808,
+        "maximum_anomaly_score": 0.7375683834639846
+    },
+    "combined_classification_counts": {
+        "Neither": 3322,
+        "Global Only": 114,
+        "Temporal Only": 78,
+        "Both": 8
+    },
+    "large_change_comparison": {
+        "cpu": {
+            "observations": 10,
+            "global_flagged": 1,
+            "temporal_flagged": 10,
+            "combined_flagged": 10
+        },
+        "memory": {
+            "observations": 10,
+            "global_flagged": 1,
+            "temporal_flagged": 10,
+            "combined_flagged": 10
+        }
+    },
+    "ground_truth_labels_available": false,
+    "classification_accuracy": null
+}

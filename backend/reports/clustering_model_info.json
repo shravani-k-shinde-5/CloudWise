@@ -1,0 +1,40 @@
+{
+    "model_name": "K-Means",
+    "learning_type": "unsupervised",
+    "feature_columns": [
+        "cpu_mean",
+        "cpu_p95",
+        "cpu_std",
+        "memory_mean",
+        "memory_p95",
+        "memory_std",
+        "disk_p95",
+        "network_activity_mean"
+    ],
+    "training_records": 148,
+    "evaluated_k_values": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+    ],
+    "selected_k": 2,
+    "selection_metric": "silhouette_score",
+    "silhouette_score": 0.7336411763219252,
+    "davies_bouldin_index": 0.7482280850234874,
+    "calinski_harabasz_score": 118.65328791124786,
+    "inertia": 653.1715565081903,
+    "mean_stability_ari": 1.0,
+    "minimum_stability_ari": 1.0,
+    "cluster_sizes": {
+        "0": 138,
+        "1": 10
+    },
+    "evaluation_type": "internal_exploratory_clustering",
+    "independent_test_dataset_available": false,
+    "ground_truth_labels_available": false,
+    "classification_accuracy": null
+}

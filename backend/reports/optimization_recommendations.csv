@@ -1,0 +1,5 @@
+machine_id,recommendation,assumed_current_instance,recommended_instance,required_vcpu,required_memory_gib,candidate_count,current_monthly_cost_usd,estimated_monthly_cost_usd,estimated_monthly_savings_usd,estimated_annual_savings_usd,estimated_savings_percentage,monthly_running_hours
+m_1933,CAPACITY_REVIEW,m5.4xlarge,,4.169207542453202,76.89937659991254,0,589.84,589.84,0.0,0.0,0.0,730.0
+m_1971,RIGHTSIZE_CANDIDATE,m5.4xlarge,r5.xlarge,3.798934281331522,29.599999999999998,12,589.84,189.8,400.04,4800.4800000000005,67.82178217821783,730.0
+m_1975,INVESTIGATE_IDLE_RESOURCE,m5.4xlarge,,2.5202040217510513,5.617763390952075,21,589.84,589.84,0.0,0.0,0.0,730.0
+m_1980,INVESTIGATE_IDLE_RESOURCE,m5.4xlarge,,2.6381636657073124,6.417763390952074,21,589.84,589.84,0.0,0.0,0.0,730.0

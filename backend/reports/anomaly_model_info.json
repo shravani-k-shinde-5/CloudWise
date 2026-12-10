@@ -1,0 +1,31 @@
+{
+    "model_name": "Isolation Forest",
+    "learning_type": "unsupervised",
+    "feature_columns": [
+        "cpu_mean",
+        "cpu_p95",
+        "memory_mean",
+        "memory_p95",
+        "disk_mean",
+        "network_in_mean",
+        "network_out_mean",
+        "cpu_lag_1",
+        "memory_lag_1"
+    ],
+    "contamination": 0.03,
+    "contamination_selection": "initial_mvp_operating_threshold",
+    "training_records": 12436,
+    "validation_records": 3456,
+    "testing_records": 3522,
+    "final_model_training_records": 15892,
+    "test_metrics": {
+        "records": 3522,
+        "normal_count": 3400,
+        "anomaly_count": 122,
+        "anomaly_percentage": 3.4639409426462238,
+        "mean_anomaly_score": 0.44900734047786056,
+        "maximum_anomaly_score": 0.7233313601838328
+    },
+    "ground_truth_anomaly_labels_available": false,
+    "classification_accuracy": null
+}

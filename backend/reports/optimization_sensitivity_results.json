@@ -1,0 +1,83 @@
+{
+    "analysis_mode": "historical_aws_simulation",
+    "assumed_instance": "m5.4xlarge",
+    "monthly_hours": 730,
+    "default_headroom_percentage": 20,
+    "headroom_policies": [
+        10,
+        20,
+        30,
+        40
+    ],
+    "total_scenario_machine_evaluations": 592,
+    "scenario_results": [
+        {
+            "headroom_percentage": 10.0,
+            "target_max_utilization": 90.0,
+            "machines_tested": 148,
+            "capacity_review": 135,
+            "rightsize_candidates": 2,
+            "idle_investigation": 2,
+            "workload_change_investigation": 4,
+            "insufficient_history": 5,
+            "retain_configuration": 0,
+            "original_monthly_cost_usd": 87296.31999999969,
+            "estimated_monthly_cost_usd": 86686.03999999969,
+            "estimated_monthly_savings_usd": 610.28,
+            "estimated_annual_savings_usd": 7323.36,
+            "estimated_savings_percentage": 0.6990901792882016
+        },
+        {
+            "headroom_percentage": 20.0,
+            "target_max_utilization": 80.0,
+            "machines_tested": 148,
+            "capacity_review": 136,
+            "rightsize_candidates": 1,
+            "idle_investigation": 2,
+            "workload_change_investigation": 4,
+            "insufficient_history": 5,
+            "retain_configuration": 0,
+            "original_monthly_cost_usd": 87296.31999999969,
+            "estimated_monthly_cost_usd": 86896.2799999997,
+            "estimated_monthly_savings_usd": 400.04,
+            "estimated_annual_savings_usd": 4800.4800000000005,
+            "estimated_savings_percentage": 0.4582552849879599
+        },
+        {
+            "headroom_percentage": 30.0,
+            "target_max_utilization": 70.0,
+            "machines_tested": 148,
+            "capacity_review": 136,
+            "rightsize_candidates": 1,
+            "idle_investigation": 2,
+            "workload_change_investigation": 4,
+            "insufficient_history": 5,
+            "retain_configuration": 0,
+            "original_monthly_cost_usd": 87296.31999999969,
+            "estimated_monthly_cost_usd": 87086.07999999968,
+            "estimated_monthly_savings_usd": 210.24,
+            "estimated_annual_savings_usd": 2522.88,
+            "estimated_savings_percentage": 0.24083489430024174
+        },
+        {
+            "headroom_percentage": 40.0,
+            "target_max_utilization": 60.0,
+            "machines_tested": 148,
+            "capacity_review": 136,
+            "rightsize_candidates": 1,
+            "idle_investigation": 2,
+            "workload_change_investigation": 4,
+            "insufficient_history": 5,
+            "retain_configuration": 0,
+            "original_monthly_cost_usd": 87296.31999999969,
+            "estimated_monthly_cost_usd": 87086.07999999968,
+            "estimated_monthly_savings_usd": 210.24,
+            "estimated_annual_savings_usd": 2522.88,
+            "estimated_savings_percentage": 0.24083489430024174
+        }
+    ],
+    "capacity_review_alternative_count": 0,
+    "default_policy_changed": false,
+    "realized_savings_verified": false,
+    "status": "passed"
+}

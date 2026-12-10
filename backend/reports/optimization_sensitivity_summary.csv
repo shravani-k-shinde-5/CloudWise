@@ -1,0 +1,5 @@
+headroom_percentage,target_max_utilization,machines_tested,capacity_review,rightsize_candidates,idle_investigation,workload_change_investigation,insufficient_history,retain_configuration,original_monthly_cost_usd,estimated_monthly_cost_usd,estimated_monthly_savings_usd,estimated_annual_savings_usd,estimated_savings_percentage
+10.0,90.0,148,135,2,2,4,5,0,87296.31999999969,86686.03999999969,610.28,7323.36,0.6990901792882016
+20.0,80.0,148,136,1,2,4,5,0,87296.31999999969,86896.2799999997,400.04,4800.4800000000005,0.4582552849879599
+30.0,70.0,148,136,1,2,4,5,0,87296.31999999969,87086.07999999968,210.24,2522.88,0.24083489430024174
+40.0,60.0,148,136,1,2,4,5,0,87296.31999999969,87086.07999999968,210.24,2522.88,0.24083489430024174

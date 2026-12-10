@@ -1,0 +1,5 @@
+machine_id,current_hour,forecast_hour,current_cpu_p95,predicted_cpu_p95,cpu_upper_estimate,current_memory_p95,predicted_memory_p95,memory_upper_estimate,global_anomaly,temporal_anomaly,anomaly_classification,cluster_id,cluster_label,distance_to_centroid
+m_1933,190,191,9.0,8.855338431348493,20.84603771226601,93.0,93.10201651120057,96.12422074989067,False,False,Neither,1,Low-CPU Workloads with Mixed Memory Demand,3.103009992746017
+m_1971,190,191,7.0,7.003972125740097,18.994671406657613,33.0,33.49522613580662,36.51743037449671,True,False,Global Only,1,Low-CPU Workloads with Mixed Memory Demand,4.487928767990081
+m_1975,190,191,0.8500000000000014,0.6103208278377393,12.601020108755256,4.0,4.0,7.022204238690094,True,False,Global Only,1,Low-CPU Workloads with Mixed Memory Demand,8.198525571220339
+m_1980,190,191,1.0,1.2001190476190475,13.190818328536563,5.0,5.0,8.022204238690094,True,False,Global Only,1,Low-CPU Workloads with Mixed Memory Demand,8.061891080468204

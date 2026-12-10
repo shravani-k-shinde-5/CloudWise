@@ -1,0 +1,43 @@
+{
+    "selected_ml_model": "Ridge Regression",
+    "best_validation_method": "Ridge Regression",
+    "validation_mae": {
+        "Naive Baseline": 7.877832014958333,
+        "Ridge Regression": 6.238477467105157,
+        "Random Forest": 6.62600708092769
+    },
+    "test_metrics": {
+        "Naive Baseline": {
+            "MAE": 20.45356745494,
+            "RMSE": 25.255074915618206,
+            "R2": -2.3498373117662035
+        },
+        "Ridge Regression": {
+            "MAE": 12.758035058693332,
+            "RMSE": 18.954404403737723,
+            "R2": -0.8868904134294029
+        },
+        "Random Forest": {
+            "MAE": 9.75763134070212,
+            "RMSE": 14.522448425781697,
+            "R2": -0.10765899591025585
+        }
+    },
+    "evaluation_training_records": 18,
+    "evaluation_testing_records": 5,
+    "final_training_records": 23,
+    "evaluation_type": "one_step_ahead",
+    "feature_columns": [
+        "day_of_week",
+        "day_of_month",
+        "is_weekend",
+        "cost_lag_1",
+        "cost_lag_2",
+        "cost_lag_3",
+        "cost_lag_7",
+        "rolling_mean_3",
+        "rolling_mean_7",
+        "rolling_std_7"
+    ],
+    "currency": "USD"
+}

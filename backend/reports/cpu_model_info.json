@@ -1,0 +1,98 @@
+{
+    "resource": "cpu",
+    "selected_ml_model": "Random Forest",
+    "best_validation_method": "Random Forest",
+    "target_column": "target_cpu_p95",
+    "forecast_horizon_hours": 1,
+    "feature_columns": [
+        "cpu_mean",
+        "cpu_p95",
+        "memory_mean",
+        "memory_p95",
+        "disk_mean",
+        "network_in_mean",
+        "network_out_mean",
+        "observation_count",
+        "cpu_lag_1",
+        "memory_lag_1"
+    ],
+    "validation_metrics": {
+        "Persistence Baseline": {
+            "MAE": 6.9464027694160135,
+            "RMSE": 9.293633561435074,
+            "R2": 0.6993481291097992,
+            "Underprediction_Rate": 48.52498494882601,
+            "Mean_Underprediction": 3.5356863335340156,
+            "P95_Underprediction": 15.5
+        },
+        "Ridge Regression": {
+            "MAE": 6.444212733809684,
+            "RMSE": 8.288486340566822,
+            "R2": 0.7608649289463278,
+            "Underprediction_Rate": 37.68813967489464,
+            "Mean_Underprediction": 2.5379025537306226,
+            "P95_Underprediction": 13.821005866245942
+        },
+        "Random Forest": {
+            "MAE": 5.829891042932943,
+            "RMSE": 7.733750827103684,
+            "R2": 0.7918036208122924,
+            "Underprediction_Rate": 42.35400361228176,
+            "Mean_Underprediction": 2.4059744330792974,
+            "P95_Underprediction": 11.990699280917516
+        },
+        "Histogram Gradient Boosting": {
+            "MAE": 5.837257647670098,
+            "RMSE": 7.734999799097952,
+            "R2": 0.7917363695005336,
+            "Underprediction_Rate": 42.56472004816376,
+            "Mean_Underprediction": 2.4859409429217663,
+            "P95_Underprediction": 12.417179976360265
+        }
+    },
+    "test_metrics": {
+        "Persistence Baseline": {
+            "MAE": 6.874474730266893,
+            "RMSE": 10.198864984004516,
+            "R2": 0.6999211642435405,
+            "Underprediction_Rate": 46.76320272572402,
+            "Mean_Underprediction": 3.621195343554798,
+            "P95_Underprediction": 16.99749999999999
+        },
+        "Ridge Regression": {
+            "MAE": 6.591623156025294,
+            "RMSE": 9.485583969897656,
+            "R2": 0.7404268143717159,
+            "Underprediction_Rate": 43.35604770017036,
+            "Mean_Underprediction": 3.375726007457661,
+            "P95_Underprediction": 17.074094372276992
+        },
+        "Random Forest": {
+            "MAE": 6.962537423455752,
+            "RMSE": 10.030570251003208,
+            "R2": 0.7097428483961365,
+            "Underprediction_Rate": 48.665530948324815,
+            "Mean_Underprediction": 4.123719098671896,
+            "P95_Underprediction": 21.94300594783039
+        },
+        "Histogram Gradient Boosting": {
+            "MAE": 7.002386470616739,
+            "RMSE": 10.148148060997832,
+            "R2": 0.702898208163393,
+            "Underprediction_Rate": 47.89892106757524,
+            "Mean_Underprediction": 4.131219570627664,
+            "P95_Underprediction": 22.73388324562823
+        }
+    },
+    "test_mae_reduction_percent": -1.2810097737524178,
+    "validation_error_margin": 11.990699280917516,
+    "test_upper_estimate_coverage_percent": 88.84156729131175,
+    "training_records": 12309,
+    "validation_records": 3322,
+    "testing_records": 3522,
+    "evaluation_model_training_records": 15631,
+    "final_training_records": 19414,
+    "evaluation_type": "chronological_one_hour_ahead",
+    "prediction_unit": "percentage",
+    "generalization_scope": "future_hours_in_same_trace"
+}
